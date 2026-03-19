@@ -48,4 +48,5 @@ class HealthResponse(BaseModel):
     """健康检查响应"""
     status: str
     neo4j_connected: bool
+    redis_connected: Optional[bool] = None
     version: str = "0.1.0"
